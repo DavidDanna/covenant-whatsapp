@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Covenant — Shop</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1 id="store-name">Covenant</h1><p id="store-tagline"></p></header>
+  <main id="products">Loading…</main>
+
+  <!-- Sticky bar at the bottom: running total + the Done button -->
+  <footer id="bar">
+    <div><span id="count">0 items</span> · <b id="total">$0.00</b></div>
+    <button id="done">Done</button>
+  </footer>
+
+  <!-- Shown after Done succeeds -->
+  <section id="finished" hidden>
+    <h2>Cart sent to WhatsApp ✓</h2>
+    <p>Close this page to go back to your chat. Your cart is waiting there.</p>
+    <a id="back" href="#" hidden>Back to WhatsApp</a>
+  </section>
+
+  <script src="/shop.js"></script>
+</body>
+</html>

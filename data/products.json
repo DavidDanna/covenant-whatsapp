@@ -1,0 +1,13 @@
+{
+  "store": { "name": "Covenant", "tagline": "African grocery · Laurel, MD" },
+  "products": [
+    { "id": "yam",      "name": "Puna yam (Ghana)",           "unit": "per tuber, about 3 lb", "priceCents": 1299, "stock": 18,  "img": "yam.jpg" },
+    { "id": "plantain", "name": "Plantain",                   "unit": "each",                  "priceCents": 89,   "stock": 120, "img": "plantain.jpg" },
+    { "id": "palmoil",  "name": "Red palm oil",               "unit": "1 liter",               "priceCents": 849,  "stock": 9,   "img": "palmoil.jpg" },
+    { "id": "gari",     "name": "Gari, white",                "unit": "4 lb bag",              "priceCents": 649,  "stock": 22,  "img": "gari.jpg" },
+    { "id": "fish",     "name": "Smoked herring (kobi style)", "unit": "pack of 3",            "priceCents": 999,  "stock": 3,   "img": "smokedfish.jpg" },
+    { "id": "pepper",   "name": "Scotch bonnet peppers",      "unit": "1/2 lb",                "priceCents": 349,  "stock": 14,  "img": "pepper.jpg" },
+    { "id": "egusi",    "name": "Egusi seeds, shelled",       "unit": "1 lb",                  "priceCents": 799,  "stock": 0,   "img": "egusi.jpg" },
+    { "id": "kenkey",   "name": "Ga kenkey with shito",       "unit": "2 balls + 1 jar",       "priceCents": 799,  "stock": 11,  "img": "kenkey.jpg" }
+  ]
+}

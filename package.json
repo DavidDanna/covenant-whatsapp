@@ -1,0 +1,13 @@
+{
+  "name": "covenant-whatsapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slice 1: WhatsApp chat -> catalog link -> cart -> cart summary back in the chat",
+  "scripts": {
+    "start": "node src/server.js",
+    "sim": "node scripts/simulate.js",
+    "sim:i": "node scripts/simulate.js -i",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}
